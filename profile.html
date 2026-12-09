@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+</head>
+<body>
+
+    <!--top section-->
+    <top>
+        <h1>Adarsha Kharel</h1>
+        <p>Computer engineering student who loves building things for the web</p>
+    </top>
+    
+
+    <!--navigation links or section-->
+    <nav>
+        <a href="#">About</a>
+        <a href="#">Education</a>
+        <a href="#">Interest</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!--main section-->
+    <main>
+        <!--about me -->
+        <h2>About me</h2>
+        
+        <img src="profile pic.png" alt="profile pic" width="120">
+
+        <p>
+            I am a Computer Engineering student.I enjoy solving problems with code andlearning new technologies. I am currentlylearning web development and improvingmy programming skills.
+        </p>
+
+        <p>
+            Visit
+            <a href="#">MDN Web Docs</a>.
+            My favourate place to learn html
+        </p>
+
+        <!--Education-->
+        <section id ="Education">
+        <table border ="5">
+            <thead>
+
+                <tr>
+                    <th>Level</th>
+                    <th>Institute</th>  <!--main column banaiyo-->
+                    <th>Year</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                
+                    <tr>
+                        <td>Bachelor</td>
+                        <td>Your Engineering College</td> <!--first row data -->
+                        <td>2023 - Present</td>
+                    </tr>
+
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>Your Higher Secondary School</td>  <!--sec row data -->
+                        <td>2021 - 2023</td>
+                    </tr>
+
+                    <tr>
+                        <td>SEE</td>
+                        <td>Your Secondary School</td>       <!--3rd row data -->
+                        <td>2021</td>
+                    </tr>
+
+            </tbody>
+        </table>
+        </section>
+
+        <!--Interest and Goals-->
+        <section id="Interest and hobbies">
+
+        <h2>Interest and Goals</h2>
+
+        <h3>My Hobbies</h3>
+
+        <ul>
+            <li>Playing pc games</li>
+            <li>Listening to kawali music</li>
+            <li>Watching podcasts</li>
+            <li>Watching anime</li>
+        </ul>
+
+        <h3>My Goal this semester</h3>
+
+        <ol>
+            <li>Build my own portfolio web</li>
+            <li>Learn javascript for backend</li>
+            <li>Fninish projects on time</li>
+        </ol>
+
+        </section>
+
+        <!--contact section-->
+
+        <section id="Contact">
+        <h2>Contact Me</h2>
+
+        <form action="post">
+
+            <label for="fullname">Full name</label>
+            <input type="text" id="fullname" name="fullname" required><br><br>
+
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" required><br><br>
+
+            <label for="phone">Phone (10 digits)</label>
+            <input type="tel" id="phone" pattern="[0-9]{10}" name="fullname" maxlength="10" minlength="10" required><br><br>
+
+                <!--Gender section with option-->
+               <fieldset>  <!--creates table-->
+
+                    <legend>Gender</legend>  <!--table ko heading-->
+
+                    <input type="radio" id="male" name="gender"value="Male">
+                    <label for="male">Male</label>
+
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+
+                </fieldset>
+                <br>
+            
+                <!-- Program options -->
+                <label for="program">Program:</label>
+
+                <select id="program" name="program"required>
+
+                    <option value="">----Select----</option>
+
+                    <option value="Computer Engineering">Computer Engineering</option>
+
+                    <option value="Civil Engineering">Civil Engineering</option>
+
+                    <option value="Electrical Engineering">Electrical Engineering</option>
+
+                </select>
+                <br>
+
+                <!--Interest table  with option-->
+                <fieldset>  <!--creates table-->
+
+                    <legend>Interests</legend>  <!--table ko heading-->
+
+                    <input type="radio" id="web" name="Interests" value="Web Developing">
+                    <label for="web">Web Development</label>
+
+
+                    <input type="radio" id="Ai" name="Interests" value="AI">
+                    <label for="Ai">AI</label>
+
+
+                    <input type="radio" id="Network" name="Interests" value="Network">
+                    <label for="network">Network</label>
+
+                </fieldset>    
+
+                <!-- Message box -->
+                <label for="message">Message:</label>
+
+                <br>
+
+                <textarea id="message" name="message" rows="7" cols="50"></textarea>
+                <br>
+
+
+                <!-- Submission button -->
+                <button type="submit">Send</button>
+
+        </form>
+        </section>
+
+    </main>
+
+<footer>
+    <p>&copy; 2026 Adarsha kharel <a href="#top">Back to top</a></p>
+</footer>
+
+</body>
+</html>
